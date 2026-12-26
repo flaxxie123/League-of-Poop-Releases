@@ -1,13 +1,27 @@
-# Leaguefork
+<p align="center"><img src="images/logo.png" width="440" alt="League of Poop"></p>
 
-A small team battle game for Windows: 1v1, 2v2 and 3v3 with six champions.
-This page only has the finished game. **[Download the newest version](https://github.com/flaxxie123/Leaguefork-Releases/releases/latest)**
+<p align="center">
+A small team battle game for Windows. Six champions, three altars, one very large swamp giant.
+</p>
 
-> Early version: all matches are on a test lane until the real map is finished, and the numbers are not balanced yet.
+<h3 align="center"><a href="https://github.com/flaxxie123/League-of-Poop-Releases/releases/latest">Download the newest version</a></h3>
+
+<p align="center"><img src="images/champions.jpg" width="800" alt="The six champions in front of their base"></p>
+
+## The game
+
+- **Teams of one to three:** normal matches, or ranked 1v1, 2v2 and 3v3 with nine ranks
+- **Six champions**, each with four spells, a passive and their own sounds
+- **A forest map** with two lanes, a jungle, altars to take and the Bogwarden to kill
+- **A shop with 45 items** that recommends what fits your champion
+- **Bots** fill the free places, and the practice tool lets you try everything alone
+- **Accounts** with a profile, match history and leaderboards
+
+> This is an early version. The numbers are not balanced yet, and the models of the jungle monsters are temporary.
 
 ## Play
 
-1. Download the `game-….zip` file and unpack it to a folder of its own.
+1. Download `game-….zip` from the [newest release](https://github.com/flaxxie123/League-of-Poop-Releases/releases/latest) and unpack it to a folder of its own.
 2. Open `server.txt` and write the address of the server in it. Ask the person who runs the server.
    On the server's own computer it is `127.0.0.1`.
 3. Open `Play.bat`. The first time, choose a name and a password and press "Create account".
@@ -24,10 +38,15 @@ One computer runs the server for everybody.
 
 **Never share the folder `ServerData`.** It has the accounts and the secret key of the server.
 
-## Updates and patch notes
+## Updates
 
-The game looks for new versions here. When there is one, a button at the top left installs it.
-The server and all players need the same version.
+The game looks for new versions here, and a button at the top left installs them. The server and all players need the same version.
+What is new is in the game and on the [releases page](https://github.com/flaxxie123/League-of-Poop-Releases/releases).
 
-Every release has its own patch notes, and the main page of the game shows them.
-All versions are on the [releases page](https://github.com/flaxxie123/Leaguefork-Releases/releases).
+## Something wrong?
+
+[Tell us here](https://github.com/flaxxie123/League-of-Poop-Releases/issues). Write what you did, what happened and which version you have. Never send your password or anything from `ServerData`.
+
+---
+
+League of Poop is a hobby project. It is not made, supported or approved by Riot Games, and has nothing to do with League of Legends.
