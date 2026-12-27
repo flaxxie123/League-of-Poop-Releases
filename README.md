@@ -22,7 +22,7 @@ A small team battle game for Windows. Six champions, three altars, one very larg
 ## Play
 
 1. Download `game-….zip` from the [newest release](https://github.com/flaxxie123/League-of-Poop-Releases/releases/latest) and unpack it to a folder of its own.
-2. Open `Play.bat`. The game finds the server by itself.
+2. Open `Moba.exe`. The game finds the server by itself.
 3. The first time, choose a name and a password and press "Create account".
 
 You need 64-bit Windows 10 or 11. The game is not signed, so Windows can warn you the first time.
